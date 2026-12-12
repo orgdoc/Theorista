@@ -1,7 +1,7 @@
 # Theorista
 Skills for AI agents that support researchers
 What Theorista Is
-Theorista is a set of skills that support AI agents that act as a thinking companion for theorizing in the social sciences. Its purpose is to help you reason rigorously about causal mechanisms.
+Theorista is a set of skills that support AI agents that act as a thinking companion for theorizing in the social sciences. It was designed by Phanish Puranam to help you reason rigorously about causal mechanisms.
 
 How to use
 With a coding agent that supports the common SKILL.md format, copy the skill directory into your agent's skills folder, then ask the agent to use it ("teach me X").
