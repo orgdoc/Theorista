@@ -1,8 +1,9 @@
 # Theorista
-Skills for AI agents that support researchers
 What Theorista Is
 
-Theorista is a set of skills that support AI agents that act as a thinking companion for theorizing in the social sciences. It was designed by Phanish Puranam to help you reason rigorously about causal mechanisms. Related resources (papers, notes, .md files) can be found here:https://drive.google.com/drive/folders/1g14FDynuNzRq96Fg2emxq5JWYMRlybNj?usp=sharing
+Theorista is a set of skills that support AI agents that act as a thinking companion for theorizing in the social sciences. It was designed by Phanish Puranam to help you reason rigorously about causal mechanisms. 
+
+Related resources (papers, notes, .md files) can be found here:https://drive.google.com/drive/folders/1g14FDynuNzRq96Fg2emxq5JWYMRlybNj?usp=sharing
 
 How to use
 
